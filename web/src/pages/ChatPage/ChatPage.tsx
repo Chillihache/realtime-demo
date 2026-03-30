@@ -59,7 +59,7 @@ const ChatPage = () => {
         {messages.map((msg) => (
           <div key={msg.id} style={{ marginBottom: '0.5rem' }}>
             <span style={{ color: '#888', fontSize: '12px' }}>
-              {new Date(msg.createdAt).toLocaleTimeString('fr-FR')}
+              {new Date(msg.createdAt + 'Z').toLocaleTimeString('fr-FR')}
             </span>
             <span style={{ marginLeft: '0.5rem' }}>{msg.content}</span>
           </div>
